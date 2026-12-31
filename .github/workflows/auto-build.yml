@@ -1,12 +1,5 @@
 name: Build the latest version
-on:
-  push:
-    paths:
-      - "**.sh"
-  pull_request:
-    paths:
-      - "**.sh"
-  workflow_dispatch:
+on: workflow_dispatch
 jobs:
   build:
     name: Build on ubuntu
