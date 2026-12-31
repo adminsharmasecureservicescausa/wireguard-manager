@@ -1,13 +1,5 @@
 name: Deploy files to github pages
-on:
-  push:
-    branches:
-      - "main"
-    paths:
-      - "assets/hosts"
-      - "assets/named.cache"
-      - "wireguard-manager.sh"
-  workflow_dispatch:
+on: workflow_dispatch
 permissions:
   contents: read
   pages: write
