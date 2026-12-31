@@ -1,8 +1,5 @@
 name: Delete old github workflows
-on:
-  schedule:
-    - cron: "0 0 1 * *"
-  workflow_dispatch:
+on: workflow_dispatch
 jobs:
   del_runs:
     runs-on: ubuntu-latest
